@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Nuevo Ticket - Redmine</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sistema de Creación de Tickets</h1>
+        <form id="ticketForm">
+            <label for="subject">Asunto:</label>
+            <input type="text" id="subject" required>
+
+            <label for="description">Descripción del Problema:</label>
+            <textarea id="description" rows="6" required></textarea>
+
+            <button type="submit">Enviar Ticket</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
